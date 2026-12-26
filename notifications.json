@@ -1,0 +1,68 @@
+{
+  "ar": {
+    "exam_night": {
+      "doom": [
+        "ليلة الامتحان.. يوم يُكرم المرء أو يت***\u200f",
+        "الامتحان بكرا مش هيسألك ذاكرت ولا لأ.. هيوريك بنفسه",
+        "بكرا هتبص للورقة والورقة تبص لك",
+        "مرحلة الفهم خلصت.. إحنا في مرحلة الستر دلوقتي"
+      ],
+      "normal": [
+        "أنا بصمجي كبير",
+        "ليك رب كريم"
+      ],
+      "easyBoy": [
+        "خسارة والله فلوس مواصلات بكرا",
+        "عيب والله تذاكر في السن ده",
+        "المادة دي لو فتحتها أكتر من نص ساعة تبقى بتظلم نفسك"
+      ]
+    },
+    "daily_general": [
+      "قوم يسطا المنهج مش هيذاكر نفسه",
+      "الزنقة بتقرب وإنت لسه في مرحلة \"هبدأ من بكرا\"",
+      "سيب التليفون من إيدك ربع ساعة بس وشوف هيحصل إيه",
+      "كل صفحة بتخلصها دلوقتي بترحمك من صياح ليلة الامتحان",
+      "شد حيلك يا وحش.. التراكمي بيستغيث",
+      "افتح أي محاضرة دلوقتي بدل ما تفتحها ليلة الامتحان وإنت بتعيط",
+      "إنت مش قولت هتلم الدنيا الأسبوع ده؟ الأسبوع بيخلص يا نجم",
+      "بصمجة النهارده على الرايق أحسن من بصمجة الفجر عالناشف",
+      "الدنيا لسه في المتناول.. متستناش لما تبقى في المستحيل",
+      "اخطفلك محاضرتين دلوقتي وارجع كمل مرقعة بضمير مستريح",
+      "الامتحان بيقرب وإنت عامل نفسك من بنها",
+      "نص ساعة جد دلوقتي وهتدعيلي ليلة الامتحان"
+    ]
+  },
+  "en": {
+    "exam_night": {
+      "doom": [
+        "Exam night... tonight decides glory or chaos",
+        "Tomorrow's exam won't ask if you studied — it'll show you itself",
+        "Tomorrow you'll stare at the paper, and the paper will stare back",
+        "Understanding phase is over — we're in survival prayers mode now"
+      ],
+      "normal": [
+        "Certified last-minute cramming legend",
+        "May the grading curve be merciful"
+      ],
+      "easyBoy": [
+        "Honestly, tomorrow's commute fare feels wasted",
+        "Studying this hard at your age is almost embarrassing",
+        "Opening this for more than 30 minutes is practically unfair to yourself"
+      ]
+    },
+    "daily_general": [
+      "Get up bro, the syllabus isn't going to study itself",
+      "Deadline is creeping closer and you're still in the \"I'll start tomorrow\" phase",
+      "Put the phone down for 15 minutes and watch what happens",
+      "Every page you finish now saves you from exam-night meltdown",
+      "Lock in legend — your cumulative GPA is calling for help",
+      "Open one lecture now instead of opening it crying on exam night",
+      "Didn't you say you'd finish everything this week? The week is almost over",
+      "Chill cramming today beats dry 4 AM panic cramming later",
+      "It's still doable — don't wait until it becomes mission impossible",
+      "Knock out two lectures now and go back to slacking guilt-free",
+      "The exam is sneaking up and you're pretending it doesn't exist",
+      "30 focused minutes today and you'll thank yourself on exam night"
+    ]
+  }
+}
