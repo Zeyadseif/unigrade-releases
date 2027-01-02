@@ -1,0 +1,26 @@
+{
+    "tag_name":  "v2.4.3+14",
+    "draft":  false,
+    "prerelease":  false,
+    "body":  "- تنويع عبارات مؤشر ما بعد الامتحان في مستويات الدمار وخربوش شاي تلقائيًا بدون تكرار متتالي\n",
+    "assets":  [
+                   {
+                       "name":  "UniGrade-Release-v2.4.3-arm64-v8a.apk",
+                       "size":  14116093,
+                       "digest":  "sha256:9c37b4f0196047b5a97d13a94a73e0999ddfd74bffb572db7edfcabd798bf771",
+                       "browser_download_url":  "https://github.com/Zeyadseif/unigrade-releases/releases/download/v2.4.3%2B14/UniGrade-Release-v2.4.3-arm64-v8a.apk"
+                   },
+                   {
+                       "name":  "UniGrade-Release-v2.4.3-armeabi-v7a.apk",
+                       "size":  13740269,
+                       "digest":  "sha256:5a56f42a070fc551b46e9e00efbf2183c56a67c26fd0a7be2eb8727136a9da59",
+                       "browser_download_url":  "https://github.com/Zeyadseif/unigrade-releases/releases/download/v2.4.3%2B14/UniGrade-Release-v2.4.3-armeabi-v7a.apk"
+                   },
+                   {
+                       "name":  "UniGrade-Release-v2.4.3-x86_64.apk",
+                       "size":  14289447,
+                       "digest":  "sha256:67b76eb9a7e53ffa512334c7cadf0c0276cd42ac9d897c5586aefe9ae05bb49d",
+                       "browser_download_url":  "https://github.com/Zeyadseif/unigrade-releases/releases/download/v2.4.3%2B14/UniGrade-Release-v2.4.3-x86_64.apk"
+                   }
+               ]
+}
